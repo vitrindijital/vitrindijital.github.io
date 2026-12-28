@@ -52,13 +52,13 @@ nav{display:flex;gap:2px;margin-left:auto}
 nav a{padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;color:var(--mut);white-space:nowrap}
 nav a:hover{color:var(--ink);background:var(--soft)}
 .hd .btn{min-height:42px;padding:0 16px}
-@media(max-width:900px){nav{display:none}.hd .btn{margin-left:auto}}
+.hd .logo,.hd .btn{white-space:nowrap}@media(max-width:1020px){nav{display:none}.hd .btn{margin-left:auto}}
 @media(max-width:380px){.hd .btn{font-size:14px;padding:0 12px}}
 </style>
 <header>
   <div class="w hd">
     <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24"><path d="M3 9l1.6-5h14.8L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-5h4v5"/></svg></span><span data-c="marka">Vitrin Dijital</span></a>
-    <nav aria-label="Bölümler"><a href="#neden">Neden site</a><a href="#paketler">Paketler</a><a href="#surec">Nasıl çalışır</a><a href="#ornek">Örnek</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
+    <nav aria-label="Bölümler"><a href="#neden">Neden site</a><a href="#urunler">Ürünler</a><a href="#paketler">Paketler</a><a href="#surec">Nasıl çalışır</a><a href="#ornek">Örnek</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
     <a class="btn c" href="#iletisim">Ücretsiz demo iste</a>
   </div>
 </header>
@@ -169,6 +169,77 @@ nav a:hover{color:var(--ink);background:var(--soft)}
         <div class="fi"><div class="ic y"><svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div><h3>Yorumlar, harita ve güncel saatler</h3><p>Gerçek Google yorumlarınız, haritanız ve o an açık olup olmadığınız ilk bakışta görünür.</p></div>
       </div>
     </div>
+  </div>
+</section>
+
+<style>
+.urs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.ur{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column}
+.ur h3{font-size:18px;line-height:1.25;margin-top:14px}
+.ur p{color:var(--mut);font-size:15px;font-weight:500;margin-top:6px}
+.uf{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:auto;padding-top:14px}
+.uf small{font-size:14px;font-weight:600;color:var(--mut);margin-left:6px;letter-spacing:0}
+.ur .btn{margin-top:12px;width:100%}
+.ug{aspect-ratio:1/.86;border-radius:12px;background:var(--soft);display:grid;place-items:center;overflow:hidden}
+.nk{width:60%;aspect-ratio:1;border-radius:14px;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 16px 28px -14px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}
+.nt{background:var(--k);color:#fff;flex:1.25;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px;text-align:center}
+.nt svg{width:26px;height:26px}.nt b{font-size:13px;line-height:1.2}
+.na{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#111}
+.na svg{width:24px;height:24px}.na span{font-size:10.5px;font-weight:700;text-align:center;line-height:1.2}
+.iki{position:relative}.iki .nk{position:absolute;width:50%}.iki .nk:first-child{left:9%;top:12%}.iki .nk:last-child{right:9%;bottom:12%}
+.iki .nt b{font-size:11px}.iki .nt svg,.iki .na svg{width:20px;height:20px}.iki .na span{font-size:9px}
+.hz svg{width:84px;height:84px;stroke-width:1.500;display:block}
+.un{color:var(--mut);font-size:15px;font-weight:500;margin-top:22px;max-width:80ch}
+@media(max-width:1020px){.urs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.urs{grid-template-columns:minmax(0,1fr)}.nt b{font-size:15px}.na span{font-size:12px}.iki .nt b{font-size:13px}.iki .na span{font-size:10.5px}}
+</style>
+<section id="urunler">
+  <div class="w">
+    <h2>Ürünler ve fiyatlar</h2>
+    <p class="sub">İşletmenizin masasına ve kasasına NFC kart, internete web sitesi.</p>
+    <div class="urs">
+      <article class="ur"><div class="ug"><div class="nk" style="--k:#1d4ed8"><div class="nt"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><b>Google'da bizi değerlendirin</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div></div>
+        <h3>Google Yorum NFC Kartı, 2 adet</h3><p>Müşteri telefonunu yaklaştırır, Google yorum sayfanız açılır.</p>
+        <div class="uf">1.500 TL</div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Google Yorum NFC Kartı, 2 adet sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug"><div class="nk" style="--k:#be185d"><div class="nt"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.9-8-10.6A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.4C20 15.100 12 20 12 20z"/></svg><b>Instagram'da takip edin</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div></div>
+        <h3>Instagram NFC Kartı, 2 adet</h3><p>Tek dokunuşla Instagram profiliniz açılır.</p>
+        <div class="uf">1.500 TL</div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Instagram NFC Kartı, 2 adet sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug"><div class="nk" style="--k:#15803d"><div class="nt"><svg viewBox="0 0 24 24"><path d="M4 20l1.300-3.900A8 8 0 1 1 8.100 19z"/><path d="M9 11h.01M12 11h.01M15 11h.01" stroke-width="3"/></svg><b>WhatsApp'tan bize yazın</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div></div>
+        <h3>WhatsApp NFC Kartı, 2 adet</h3><p>Müşteri numaranızı kaydetmeden size mesaj atar.</p>
+        <div class="uf">1.500 TL</div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, WhatsApp NFC Kartı, 2 adet sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug"><div class="nk" style="--k:#b45309"><div class="nt"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><path d="M7.500 8.500h.01" stroke-width="3"/></svg><b>İlanlarımızı görün</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div></div>
+        <h3>İlan Sayfası NFC Kartı, 2 adet</h3><p>Emlakçı ve galeriler için. İlan sayfanız açılır.</p>
+        <div class="uf">1.500 TL</div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, İlan Sayfası NFC Kartı, 2 adet sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug iki"><div class="nk" style="--k:#1d4ed8"><div class="nt"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><b>Google'da bizi değerlendirin</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div><div class="nk" style="--k:#be185d"><div class="nt"><svg viewBox="0 0 24 24"><path d="M12 20s-8-4.9-8-10.6A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.4C20 15.100 12 20 12 20z"/></svg><b>Instagram'da takip edin</b></div><div class="na"><svg class="dal" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 0 6M11 6.500a9 9 0 0 1 0 11M15 4a13 13 0 0 1 0 16"/></svg><span>Telefonunuzu yaklaştırın</span></div></div></div>
+        <h3>Karma NFC Seti, 2 adet</h3><p>Bir Google yorum kartı, bir Instagram kartı.</p>
+        <div class="uf">1.500 TL</div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Karma NFC Seti, 2 adet sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug" style="background:#dcfce7"><span class="hz"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h6M7 16h4"/></svg></span></div>
+        <h3>Vitrin Site</h3><p>İşletmenize özel, telefona uygun tek sayfa web sitesi.</p>
+        <div class="uf">30.000 TL<small>tek seferlik</small></div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Vitrin Site sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug" style="background:#fef3c7"><span class="hz"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800"/><path d="M20 3v4h-4"/></svg></span></div>
+        <h3>Aylık Site Bakımı</h3><p>Menü, fiyat, fotoğraf ve kampanya güncellemeleri.</p>
+        <div class="uf">5.000 TL<small>/ ay</small></div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Aylık Site Bakımı sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+      <article class="ur"><div class="ug" style="background:#e0f2fe"><span class="hz"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span></div>
+        <h3>Yıllık Site Bakımı, peşin</h3><p>12 ay bakım, 9 ay fiyatına.</p>
+        <div class="uf">45.000 TL<small>/ yıl</small></div>
+        <a class="btn g" data-link="wa" data-msg="Merhaba, Yıllık Site Bakımı, peşin sipariş etmek istiyorum." href="#iletisim" target="_blank" rel="noopener">Sipariş ver</a>
+      </article>
+    </div>
+    <p class="un">NFC kartlar pleksidir, bağlantınız yüklenmiş ve kullanıma hazır teslim edilir. Sipariş üzerine hazırlanır, en geç 15 iş günü içinde kargoya verilir. Kargo ücreti siparişi onaylamadan önce bildirilir. Görseller temsilîdir.</p>
   </div>
 </section>
 
@@ -614,13 +685,13 @@ nav a:hover{color:var(--ink);background:var(--soft)}
         <p>Hizmet sağlayıcı: <span data-c="ad">satıcı adı soyadı eklenecek</span> (<span data-c="marka">Vitrin Dijital</span>). Adres: <span data-c="adres">adres eklenecek</span>. Telefon: <span data-c="tel">telefon eklenecek</span>. E-posta: <span data-c="mail">e-posta eklenecek</span>.</p>
         <p>Alıcı: Hizmeti satın alan gerçek veya tüzel kişidir; bilgileri sipariş ve ödeme sırasında alınır.</p>
         <h4>2. Konu</h4>
-        <p>Bu sözleşme, alıcının bu site, telefon veya mesaj yoluyla sipariş ettiği web sitesi tasarımı, kurulumu, aylık bakım ve dijital içerik hizmetlerinin kapsamını ve tarafların hak ve yükümlülüklerini düzenler.</p>
+        <p>Bu sözleşme, alıcının bu site, telefon veya mesaj yoluyla sipariş ettiği web sitesi tasarımı, kurulumu, aylık bakım ve dijital içerik hizmetleri ile NFC kart ürünlerinin kapsamını ve tarafların hak ve yükümlülüklerini düzenler.</p>
         <h4>3. Kapsam ve teslim</h4>
-        <p>Hizmetin kapsamı, seçilen paketin bu sayfadaki açıklamasıdır. Site, alıcının gerekli bilgi ve içerikleri iletmesinden sonra en geç 7 iş günü içinde yayına alınır. Hizmet dijitaldir, fiziksel teslimat yoktur.</p>
+        <p>Hizmetin kapsamı, seçilen paketin bu sayfadaki açıklamasıdır. Site, alıcının gerekli bilgi ve içerikleri iletmesinden sonra en geç 7 iş günü içinde yayına alınır. Bu hizmetler dijitaldir, fiziksel teslimatı yoktur. NFC kartlar, sipariş onayından sonra en geç 15 iş günü içinde kargoya verilir.</p>
         <h4>4. Bedel ve ödeme</h4>
         <p>Fiyatlar Türk lirasıdır. Ödeme, kredi veya banka kartıyla, lisanslı bir ödeme kuruluşunun 3D Secure korumalı ödeme sayfası üzerinden alınır. Kart bilgileri hizmet sağlayıcı tarafından görülmez ve saklanmaz. Aylık bakım ücreti her dönem başında ödeme linkiyle tahsil edilir.</p>
         <h4>5. Cayma hakkı ve 14 gün iade garantisi</h4>
-        <p>Alıcı, ödemenin yapıldığı tarihten itibaren 14 gün içinde gerekçe göstermeden sözleşmeden cayabilir; bu durumda ödenen tutarın tamamı iade edilir. 14 günden sonra iptal ve iade koşulları uygulanır.</p>
+        <p>Alıcı, ödemenin yapıldığı tarihten itibaren 14 gün içinde gerekçe göstermeden sözleşmeden cayabilir; bu durumda ödenen tutarın tamamı iade edilir. 14 günden sonra iptal ve iade koşulları uygulanır. NFC kartlarda 14 günlük süre, ürünün teslim alındığı gün başlar.</p>
         <h4>6. Fikri haklar</h4>
         <p>Bedeli ödenmiş sitenin tasarımı ve içeriklerinin kullanım hakkı alıcıya aittir. Alan adı alıcı adına kaydedilir.</p>
         <h4>7. Uyuşmazlıklar</h4>
@@ -630,6 +701,7 @@ nav a:hover{color:var(--ink);background:var(--soft)}
         <ul>
           <li>Ücretsiz demo aşamasında hiçbir ödeme alınmaz. Demoyu beğenirseniz ödeme yapılır ve çalışma başlar.</li>
           <li>Ödemeden sonraki 14 gün içinde iade talep ederseniz ödediğiniz tutarın tamamı iade edilir. Bu 14 gün içinde sitede istediğiniz değişiklikleri de yaparız.</li>
+          <li>NFC kartları teslim aldıktan sonraki 14 gün içinde iade edebilirsiniz. Arızalı gelen kart ücretsiz değiştirilir.</li>
           <li>14 gün geçtikten sonra o döneme ait ödeme iade edilmez.</li>
           <li>Aylık bakımı istediğiniz zaman iptal edebilirsiniz. İptal bir sonraki dönemden itibaren geçerlidir ve abonelik yenilenmez; içinde bulunulan ayın ücreti iade edilmez.</li>
           <li>Yıllık peşin ödemelerde 14 günden sonra iptal edilirse, kullanılmamış tam aylar hediye aylar düşülerek iade edilir.</li>
@@ -637,7 +709,8 @@ nav a:hover{color:var(--ink);background:var(--soft)}
         </ul>
       </div></details>
       <details id="teslimat"><summary>Teslimat koşulları</summary><div class="lt">
-        <p>Hizmetlerimiz dijitaldir; kargo veya fiziksel teslimat yoktur. Demo site 48 saat içinde WhatsApp veya e-postayla gönderilir. Onay ve ödemenin ardından site, alıcının bilgileri tamamlandıktan sonra en geç 7 iş günü içinde alıcının alan adında yayına alınarak teslim edilir. Aylık bakım taleplerine 2 iş günü içinde dönüş yapılır.</p>
+        <p>NFC kartlar, sipariş onayından sonra en geç 15 iş günü içinde kargoya verilir; Kurşunlu içinde elden teslim edilebilir. Kargo ücreti sipariş onayından önce bildirilir.</p>
+        <p>Web sitesi ve bakım hizmetleri dijitaldir, kargosu yoktur. Demo site 48 saat içinde WhatsApp veya e-postayla gönderilir. Onay ve ödemenin ardından site, alıcının bilgileri tamamlandıktan sonra en geç 7 iş günü içinde alıcının alan adında yayına alınarak teslim edilir. Aylık bakım taleplerine 2 iş günü içinde dönüş yapılır.</p>
       </div></details>
       <details id="gizlilik"><summary>Gizlilik politikası ve KVKK aydınlatma metni</summary><div class="lt">
         <p>Veri sorumlusu: <span data-c="ad">satıcı adı soyadı eklenecek</span> (<span data-c="marka">Vitrin Dijital</span>).</p>
@@ -700,7 +773,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 100px}
   document.querySelectorAll('[data-link]').forEach(a => {
     const t = a.dataset.link;
     const href = t === 'tel' && num ? 'tel:+90' + num
-      : t === 'wa' && num ? 'https://wa.me/90' + num
+      : t === 'wa' && num ? 'https://wa.me/90' + num + (a.dataset.msg ? '?text=' + encodeURIComponent(a.dataset.msg) : '')
       : t === 'mail' && C.mail ? 'mailto:' + C.mail : '';
     if (href) { a.href = href; a.removeAttribute('aria-disabled'); }
     else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); }
